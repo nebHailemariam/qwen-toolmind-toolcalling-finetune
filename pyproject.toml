@@ -15,7 +15,8 @@ dependencies = [
     "wandb (>=0.26.1,<0.27.0)",
     "torchvision (>=0.26.0,<0.27.0)",
     "transformers (>=5.8.0,<6.0.0)",
-    "torchao (>=0.17.0,<0.18.0)"
+    "torchao (>=0.17.0,<0.18.0)",
+    "jupyter (>=1.1.1,<2.0.0)"
 ]
 
 [dependency-groups]
