@@ -1,5 +1,5 @@
 [project]
-name = "ai-telco"
+name = "littlelamb-toolmind-finetune"
 version = "0.1.0"
 description = "Fine-tune LittleLamb-ToolCalling for function calling on the ToolMind dataset with SFT and LoRA."
 authors = [
